@@ -1,8 +1,8 @@
 %global debug_package %{nil}
-%global archive_sha256 85fbae2b728b7cde64c284e1d12750df3c5bd09c7afb2856c1ce24710bf2cafd
+%global archive_sha256 67fcd6a45d752fccfecdf098089ada262b448fd3bcede7da9d38219cf3f72313
 Name: freerdp-hw
-Version: 3.34.2
-Release: 2%{?dist}
+Version: 3.35.0
+Release: 1%{?dist}
 Summary: Standalone FreeRDP SDL3 client with FFmpeg hardware acceleration
 License: Apache-2.0 AND HPND AND LGPL-2.1-or-later AND LicenseRef-Fedora-Public-Domain AND OFL-1.1
 URL: https://www.freerdp.com/
